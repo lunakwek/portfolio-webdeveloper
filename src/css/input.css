@@ -1,1 +1,11 @@
+@import url("https://googleapis.com");
 @import "tailwindcss";
+
+
+ @theme {
+  --color-primary: #1C4E8B;
+  --color-surface: #EDF1F2;
+  --color-background: #FFFFFF;
+  --color-foreground: #000000;
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+}
