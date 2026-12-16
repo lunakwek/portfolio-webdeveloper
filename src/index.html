@@ -5,12 +5,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/output.css">
-    <title>Document</title>
+    <title>Portfolio - Luna Keirsgieter</title>
 </head>
 
-<body class="flex min-h-screen flex-col">
-
+<body class="flex min-h-screen flex-col bg-white">
     <div id="navbar"></div>
+    <main>
+        <section class="bg-white dark:bg-primary mx-2 sm:mx-6 mt-2 rounded-xl lg:min-h-150 flex items-center">
+            <div
+                class="w-full max-w-6xl px-5 sm:px-10 py-6 sm:py-10 mx-auto grid gap-6 sm:gap-10 lg:grid-cols-12 items-center">
+                <div class="lg:col-span-6">
+                    <p class="text-xs sm:text-base font-medium text-white mb-1 sm:mb-2">
+                        Portfolio - Luna Keirsgieter
+                    </p>
+                    <h1 class="text-4xl sm:text-6xl xl:text-7xl font-bold  text-white">
+                        Web<br>Developer
+                    </h1>
+
+                    <div class="mt-5 sm:mt-10">
+                        <a href="#projecten"
+                            class="inline-flex items-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 text-sm sm:text-base font-semibold text-gray-900 rounded-xl bg-gray-100 hover:bg-white transition shadow-sm">
+                            <span>Bekijk mijn projecten</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-6 flex items-center justify-center lg:justify-end">
+                    <div
+                        class="bg-white p-2.5 sm:p-4 rounded-xl shadow-lg rotate-1 sm:rotate-3 hover:rotate-1 transition-transform duration-300 w-full max-w-70 sm:max-w-md">
+                        <img src="img/tijdelijkefoto.png" alt="Portfolio foto"
+                            class="w-full h-48 sm:h-80 lg:h-96 object-cover rounded-lg">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="bg-surface py-3.5 sm:py-4 px-5 sm:px-10 mt-3 lg:mt-4">
+            <div class="max-w-7xl mx-auto flex items-center justify-between gap-4 text-xs sm:text-sm text-gray-800">
+                <a href="https://www.linkedin.com/in/luna-keirsgieter-8b04b135a/" target="_blank"
+                    class="hover:underline">
+                    linkedin
+                </a>
+                <a href="mailto:Lunakwek@outlook.com" class="hover:underline truncate">
+                    Email address
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <div class="bg-surface ">
+        <p class="text-4xl  text-primary">
+            Mijn Vaardigheden
+        </p>
+    </div>
     <script src="js/navbar.js"></script>
 
 </body>
