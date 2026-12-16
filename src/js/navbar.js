@@ -51,7 +51,7 @@ document.getElementById("navbar").innerHTML = `
                     <span
                         class="absolute bottom-0 left-0 w-3xs h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left"></span>
                 </a>
-                <a href="contact.php" class="relative pb-1 text-xl font-medium group">
+                <a href="#" class="relative pb-1 text-xl font-medium group">
                     Contact
                     <span
                         class="absolute bottom-0 left-0 w-3xs h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left"></span>
